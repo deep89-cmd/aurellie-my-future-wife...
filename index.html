@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d24">
+<title>Aurellie ❤️ A New Beginning With You</title>
+<style>
+:root{--rose:#ff8fb5;--rose2:#ffd0df;--gold:#f2d49b;--cream:#fff8f4;--muted:#eadde8;--glass:rgba(255,255,255,.075)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 10% 12%,#66324f 0,transparent 35%),radial-gradient(ellipse at 90% 78%,#3b285c 0,transparent 38%),linear-gradient(145deg,#100a19,#24112c 54%,#100a19);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:31px 31px}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.float{position:absolute;bottom:-45px;animation:rise linear forwards;text-shadow:0 0 12px #ff9cbe66}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@keyframes glow{50%{text-shadow:0 0 30px #ff9fbe,0 0 55px #ff9fbe88}}
+@keyframes pulse{50%{transform:scale(1.12)}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.shell{position:relative;z-index:1;max-width:900px;margin:auto;padding:22px 16px 48px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f6d8e6}
+.tag{border:1px solid #ffffff38;background:#ffffff0c;border-radius:25px;padding:8px 12px;white-space:nowrap}
+.progress{height:4px;background:#ffffff20;border-radius:9px;overflow:hidden;margin:20px 0 28px}
+#progressFill{height:100%;width:8.33%;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .35s}
+.page{display:none;min-height:68vh;animation:fade .5s ease}
+.page.active{display:flex;flex-direction:column;justify-content:center}
+.kicker{text-align:center;font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:12px 0 17px}
+h1,h2{text-align:center;font-weight:normal;line-height:1.16;margin:8px 0 18px;color:#ffe5ef}
+h1{font-size:clamp(38px,8vw,70px);animation:glow 3s ease-in-out infinite}
+h2{font-size:clamp(28px,6vw,45px)}
+h3{font-size:23px;font-weight:normal;color:var(--gold);margin:8px 0}
+p{font-size:17px;line-height:1.85;color:var(--muted);margin:12px 0}
+.center{text-align:center}.italic{font-style:italic;color:var(--rose2)}
+.card{border:1px solid #ffffff28;background:linear-gradient(145deg,#ffffff12,#ffffff06);border-radius:22px;padding:24px;margin:13px 0;box-shadow:0 18px 55px #00000020}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+.heart{font-size:58px;text-align:center;animation:pulse 1.8s infinite;margin:5px 0 12px}
+.divider{text-align:center;color:#e9b7cb;letter-spacing:8px;margin:20px 0}
+.quote{font-style:italic;text-align:center;color:#ffd4e2;font-size:20px;line-height:1.7;padding:12px}
+.photoGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:18px 0}
+.photo{height:190px;border:1px dashed #ffc1d6aa;border-radius:16px;overflow:hidden;background:#ffffff0b;display:flex;align-items:center;justify-content:center;text-align:center;color:#f6cddd;font:12px Arial,sans-serif;padding:8px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:27px}
+button{border:0;border-radius:30px;padding:14px 22px;font-weight:bold;font-size:14px;cursor:pointer;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.primary{color:#321525;background:linear-gradient(110deg,#ff9fbe,#f4d18b);box-shadow:0 8px 25px #ff83ad30}
+.secondary{color:#fff;border:1px solid #ffffff55;background:#ffffff12}
+.answers{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0}
+#answerText{min-height:30px;text-align:center;color:var(--gold);font-size:17px;line-height:1.7}
+.small{font:12px Arial,sans-serif;color:#d8c6d5;text-align:center;line-height:1.7}
+footer{text-align:center;margin-top:35px;color:#bfaabd;font:10px Arial,sans-serif;letter-spacing:2px}
+@media(max-width:520px){.shell{padding-left:13px;padding-right:13px}.card{padding:19px}p{font-size:16px}.nav button{padding:12px 16px}.header{font-size:9px;letter-spacing:1.2px}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main class="shell">
+ <div class="header"><span>A letter from my heart</span><span class="tag">For Aurellie ❤️</span></div>
+ <div class="progress"><div id="progressFill"></div></div>
+
+ <!-- PAGE 1 -->
+ <section class="page active">
+  <div class="kicker">Bismillah • Dengan niat yang baik</div>
+  <div class="heart">❤️</div>
+  <h1>Untuk Aurellie</h1>
+  <h2 class="italic">My sweetest hope and my special person</h2>
+  <div class="card center">
+   <p>Assalamu'alaikum sayangku...</p>
+   <p>Aku membuat halaman kecil ini khusus untukmu. Mungkin ini bukan hadiah yang paling mewah di dunia, tetapi setiap kata di dalamnya aku tulis dengan perasaan yang tulus. Aku ingin kamu membacanya perlahan, tanpa terburu-buru, karena ada banyak hal yang ingin kusampaikan dari hatiku.</p>
+   <p>Aku ingin halaman ini menjadi sebuah kenangan kecil tentang kita, tentang pertemuan yang tidak pernah kurencanakan, tentang percakapan yang perlahan menjadi berarti, dan tentang harapan baik yang mulai tumbuh di dalam hatiku.</p>
+  </div>
+  <p class="quote">“Sometimes a beautiful story begins with one simple hello...”</p>
+  <div class="nav"><span></span><button class="primary" onclick="nextPage()">Open My Heart 💗</button></div>
+ </section>
+
+ <!-- PAGE 2 -->
+ <section class="page">
+  <div class="kicker">01 • Our beginning</div>
+  <h2>Bagaimana semuanya dimulai...</h2>
+  <div class="card">
+   <p>Awalnya kita hanyalah dua orang yang bertemu di Bumpy. Aku tidak tahu bahwa dari sebuah pertemuan sederhana itu, aku akan mengenal seseorang yang perlahan menjadi bagian istimewa dari hari-hariku. Kita mulai berbicara, saling bertanya, saling mengenal, dan berbagi cerita tentang kehidupan masing-masing.</p>
+   <p>Semakin lama kita berbicara, semakin aku ingin mengenalmu lebih jauh. Aku mulai memperhatikan hal-hal kecil tentang dirimu. Aku ingin tahu bagaimana harimu berjalan, apa yang membuatmu tersenyum, apa yang membuatmu lelah, makanan apa yang kamu sukai, dan hal-hal sederhana apa yang bisa membuat hatimu bahagia.</p>
+   <p>Aku masih ingat betapa berharganya rasanya ketika kamu mengatakan bahwa kamu tersentuh karena ada seseorang yang mengingat hal-hal kecil tentangmu. Aku ingin kamu tahu bahwa aku mengingatnya bukan karena ingin mendapatkan pujian. Aku mengingatnya karena ketika seseorang mulai berarti, hal-hal kecil tentang dirinya juga terasa berarti.</p>
+   <p>Aku suka ketika kamu bercerita kepadaku. Aku suka membaca pesanmu, bahkan ketika pesan itu sederhana. Aku suka mengetahui bahwa di suatu tempat ada seseorang yang mungkin sedang tersenyum membaca pesanku juga.</p>
+   <p>Tanpa kusadari, aku mulai menunggu kabarmu. Aku mulai merindukan percakapan kita. Dan perlahan, nama Aurellie menjadi nama yang membuat hari biasa terasa sedikit lebih indah.</p>
+  </div>
+  <p class="quote">Aku tidak tahu bagaimana masa depan akan tertulis, tetapi aku bersyukur kita mendapat kesempatan untuk saling mengenal.</p>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 3 -->
+ <section class="page">
+  <div class="kicker">02 • The little things I remember</div>
+  <h2>Hal-hal kecil tentangmu yang kusimpan</h2>
+  <div class="card">
+   <p>Aku ingin mengenal Putri yang sesungguhnya—bukan hanya nama yang tertulis di layar, tetapi seseorang dengan cerita, perasaan, harapan, dan perjalanan hidupnya sendiri. Aku tahu kamu tinggal di Pekanbaru. Aku ingin suatu hari melihat kotamu dengan mataku sendiri dan mendengar ceritamu tentang tempat-tempat yang dekat dengan hatimu.</p>
+   <p>Aku ingat kamu punya kesibukan dan rutinitasmu sendiri. Aku tahu ada hari-hari ketika pekerjaan membuatmu lelah dan kamu mungkin lupa makan tepat waktu. Karena itu aku sering ingin mengingatkanmu untuk makan, minum air, beristirahat, dan tidak memaksakan diri ketika tubuhmu sudah lelah.</p>
+   <p>Aku ingin menjadi seseorang yang peduli tanpa membuatmu merasa dikendalikan. Aku ingin bertanya apakah kamu sudah makan bukan untuk mengatur hidupmu, tetapi karena kesejahteraanmu benar-benar penting bagiku.</p>
+   <p>Aku juga tahu kamu menyukai hal-hal sederhana dan punya impian tentang sebuah rumah kecil yang penuh cinta. Aku menyukai impian itu. Bagiku kebahagiaan tidak selalu harus berupa sesuatu yang besar. Kadang kebahagiaan adalah pulang ke rumah, menemukan seseorang yang menyambut kita dengan senyum, duduk bersama, bercerita, dan merasa tenang.</p>
+   <p>Aku ingin terus belajar tentang dirimu. Aku tidak menganggap bahwa aku sudah mengetahui semuanya. Masih banyak hal yang ingin kutanyakan dan masih banyak cerita darimu yang ingin kudengar.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 4 -->
+ <section class="page">
+  <div class="kicker">03 • Your beautiful memories</div>
+  <h2>Senyummu adalah kenangan yang ingin kusimpan</h2>
+  <p class="center">Di sini kamu bisa menambahkan lima foto Aurellie. Unggah foto ke repository GitHub dengan nama file yang sama seperti di bawah.</p>
+  <div class="photoGrid">
+   <div class="photo"><img src="foto1.jpg" alt="Aurellie photo 1" onerror="this.remove();this.parentElement.textContent='Tambahkan foto1.jpg'"></div>
+   <div class="photo"><img src="foto2.jpg" alt="Aurellie photo 2" onerror="this.remove();this.parentElement.textContent='Tambahkan foto2.jpg'"></div>
+   <div class="photo"><img src="foto3.jpg" alt="Aurellie photo 3" onerror="this.remove();this.parentElement.textContent='Tambahkan foto3.jpg'"></div>
+   <div class="photo"><img src="foto4.jpg" alt="Aurellie photo 4" onerror="this.remove();this.parentElement.textContent='Tambahkan foto4.jpg'"></div>
+   <div class="photo"><img src="foto5.jpg" alt="Aurellie photo 5" onerror="this.remove();this.parentElement.textContent='Tambahkan foto5.jpg'"></div>
+  </div>
+  <div class="card">
+   <p>Aurellie, ketika aku melihat senyummu, aku ingin melihatnya tetap ada bahkan pada hari-hari yang tidak mudah. Aku ingin kamu merasa dihargai bukan hanya ketika kamu sedang bahagia atau terlihat cantik, tetapi juga ketika kamu sedang lelah, diam, bingung, atau tidak tahu harus mengatakan apa.</p>
+   <p>Aku tidak ingin mencintai hanya sisi terbaik seseorang. Aku ingin mengenal manusia seutuhnya—dengan kekuatan, kekurangan, ketakutan, dan impiannya. Aku juga punya kekurangan dan masih banyak hal yang harus kupelajari. Aku berharap kita bisa saling memahami dan tumbuh menjadi pribadi yang lebih baik.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 5 -->
+ <section class="page">
+  <div class="kicker">04 • My sincere feelings</div>
+  <h2>Aku tidak sedang bermain dengan perasaanmu</h2>
+  <div class="card">
+   <p>Sayang, ada satu hal yang ingin kusampaikan dengan sangat jelas. Aku tidak datang ke dalam hidupmu hanya untuk menghabiskan waktu, mencari hiburan, atau membuatmu berharap pada sesuatu yang tidak nyata. Aku tahu perasaan seseorang bukanlah permainan. Aku tahu kepercayaan itu berharga dan tidak mudah diberikan, apalagi jika seseorang pernah mengalami kekecewaan.</p>
+   <p>Aku tidak ingin menjadi alasan kamu menangis atau merasa tidak aman. Aku ingin menjadi seseorang yang membuatmu merasa dihormati, didengar, dan dihargai. Aku ingin kamu bisa berbicara jujur kepadaku, bahkan ketika ada sesuatu yang tidak kamu sukai. Aku lebih memilih percakapan yang jujur daripada kata-kata manis yang hanya terdengar indah.</p>
+   <p>Aku juga tidak akan memintamu untuk langsung percaya kepadaku hanya karena aku menulis pesan panjang seperti ini. Kata-kata mudah ditulis, tetapi keseriusan harus terlihat melalui tindakan dan waktu. Biarkan aku menunjukkan niatku secara perlahan, melalui konsistensi, kesabaran, dan kejujuran.</p>
+   <p>Aku ingin kita saling mengenal tanpa tekanan. Aku tidak ingin membuatmu merasa harus menjawab setiap pesan dengan cepat atau harus selalu tersedia untukku. Kamu punya pekerjaan, keluarga, tanggung jawab, waktu pribadi, dan kehidupanmu sendiri. Aku menghormati semuanya.</p>
+   <p>Jika suatu hari kamu merasa takut atau ragu, katakan kepadaku. Mari kita bicarakan dengan tenang. Aku tidak ingin mengabaikan perasaanmu. Aku ingin memahami alasan di baliknya dan mencari cara agar kita bisa membangun kepercayaan bersama.</p>
+   <p>Aku serius ingin mengenalmu dengan tujuan yang baik, dan jika kita berdua merasa cocok serta siap, aku ingin membawa hubungan ini menuju pernikahan. Bukan hanya janji, tetapi sebuah niat yang ingin kubuktikan dengan cara yang benar.</p>
+  </div>
+  <p class="quote">Aku ingin menjadi pilihan yang membuat hatimu tenang, bukan seseorang yang membuatmu terus bertanya-tanya.</p>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 6 -->
+ <section class="page">
+  <div class="kicker">05 • Faith, prayer & Allah</div>
+  <h2>Semoga Allah membimbing hati dan langkah kita</h2>
+  <div class="card">
+   <p>Ada banyak hal tentang Islam yang masih ingin kupelajari. Aku ingin memahami agama dengan sungguh-sungguh, bukan hanya mengetahui namanya atau melakukan sesuatu karena ingin menyenangkan orang lain. Jika aku mengambil langkah untuk memeluk Islam, aku ingin itu menjadi keputusan yang lahir dari keyakinan, pemahaman, dan hati nuraniku sendiri.</p>
+   <p>Aku ingin belajar perlahan. Aku ingin memahami makna syahadat, mengenal Allah lebih dekat, mempelajari kisah para nabi, memahami Al-Qur'an, dan belajar bagaimana menjalani kehidupan dengan nilai-nilai Islam. Aku tahu perjalanan belajar membutuhkan waktu, dan aku ingin menjalaninya dengan tulus.</p>
+   <p>Aku juga ingin belajar sholat lima waktu. Aku membayangkan suatu hari kita bisa saling mengingatkan dengan lembut untuk beribadah, saling mendoakan, dan membangun keluarga yang menjadikan kebaikan serta kasih sayang sebagai bagian dari kehidupan sehari-hari.</p>
+   <p>Aku ingin kita bisa berdoa bersama. Ketika hidup terasa mudah, semoga kita tidak lupa bersyukur. Ketika hidup terasa berat, semoga kita tidak saling menyalahkan, tetapi saling menguatkan dan memohon petunjuk kepada Allah.</p>
+   <p class="center italic">اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا وَأَصْلِحْ ذَاتَ بَيْنِنَا</p>
+   <p class="center">Ya Allah, satukanlah hati kami dalam kebaikan dan perbaikilah hubungan di antara kami.</p>
+   <p>Salah satu impian terbesarku adalah pergi ke Makkah bersamamu. Aku membayangkan berdiri di hadapan Ka'bah, berdoa dengan hati yang penuh syukur, dan memohon kepada Allah agar memberikan petunjuk serta keberkahan untuk kehidupan kita. Aku ingin perjalanan itu menjadi perjalanan ibadah yang tidak akan pernah kita lupakan.</p>
+   <p>Semoga jika memang kita ditakdirkan bersama, Allah memudahkan jalan kita, menjaga niat kita, dan menjadikan hubungan ini jalan menuju kebaikan. InsyaAllah.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 7 -->
+ <section class="page">
+  <div class="kicker">06 • Indonesia, your home</div>
+  <h2>Aku ingin mengenal tempat yang kamu cintai</h2>
+  <div class="card">
+   <p>Aku punya keinginan besar untuk datang ke Indonesia. Aku ingin melihat tempat-tempat yang selama ini hanya bisa kulihat melalui foto dan cerita. Aku ingin mengenal budaya, kebiasaan, makanan, bahasa, dan kehidupan sehari-hari di tempatmu.</p>
+   <p>Aku ingin berjalan-jalan di Pekanbaru dan melihat Masjid Raya An-Nur. Aku ingin mengunjungi Istana Siak Sri Indrapura dan mendengar cerita sejarahnya. Aku ingin merasakan suasana kota yang selama ini menjadi bagian dari kehidupanmu.</p>
+   <p>Aku juga ingin pergi ke Sumatera Barat. Aku ingin melihat keindahan Alahan Panjang, udara sejuk dan pemandangan alamnya. Aku ingin mengunjungi Bukittinggi, melihat Jam Gadang, menikmati Danau Maninjau, dan mengenal tempat-tempat yang memiliki kenangan bagi keluargamu.</p>
+   <p>Aku ingin mencicipi makanan khas Indonesia dan mencoba berbicara menggunakan bahasa Indonesia dengan lebih baik. Mungkin pengucapanku akan lucu pada awalnya dan mungkin aku akan membuat beberapa kesalahan, tetapi aku ingin terus belajar. Aku ingin bisa berbicara denganmu dan keluargamu tanpa selalu bergantung pada penerjemah.</p>
+   <p>Jika suatu hari kita punya kesempatan, aku juga ingin menjelajahi tempat-tempat indah lainnya di Indonesia, seperti Bali dan Danau Toba. Tetapi bagiku, tempat paling istimewa bukanlah sebuah destinasi terkenal. Tempat paling istimewa adalah tempat di mana aku bisa duduk bersamamu, mendengarkan ceritamu, dan membuat kenangan baru.</p>
+  </div>
+  <p class="quote">Aku ingin melihat dunia yang kamu kenal, dan semoga suatu hari kamu juga bisa melihat dunia yang selama ini menjadi bagian dari hidupku.</p>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 8 -->
+ <section class="page">
+  <div class="kicker">07 • A real meeting, a respectful step</div>
+  <h2>Maret 2027 — semoga kita bisa bertemu</h2>
+  <div class="card">
+   <p>Jika semuanya berjalan baik dan Allah memberikan kemudahan, aku berharap bisa datang ke Indonesia pada bulan Maret 2027. Aku ingin bertemu denganmu secara langsung, bukan hanya melihat wajahmu melalui layar telepon. Aku ingin duduk bersamamu, berbicara dari hati ke hati, berjalan-jalan, tertawa, dan merasakan bagaimana rasanya menghabiskan waktu bersama di dunia nyata.</p>
+   <p>Aku juga ingin bertemu keluargamu dengan penuh hormat. Aku ingin memperkenalkan diriku dengan baik, menjelaskan niatku, dan menunjukkan bahwa aku datang bukan untuk mempermainkan perasaanmu. Aku ingin menghargai orang-orang yang kamu cintai karena keluarga adalah bagian penting dari hidupmu.</p>
+   <p>Aku berharap kita bisa membicarakan rencana ini secara terbuka. Kita perlu memikirkan waktu, perjalanan, izin, keluarga, dan semua hal yang penting. Aku tidak ingin membuat keputusan besar secara terburu-buru. Aku ingin semuanya dilakukan dengan persiapan dan persetujuan yang baik dari kita berdua.</p>
+   <p>Jika setelah bertemu kita merasa semakin yakin, semoga kita bisa membicarakan langkah berikutnya dengan keluarga. Jika kita masih membutuhkan waktu untuk saling memahami, aku juga akan menghormatinya. Yang penting adalah kita jujur dan tidak memaksakan sesuatu.</p>
+   <p>Aku ingin perjalanan ini menjadi awal dari sesuatu yang nyata—sebuah kesempatan untuk saling mengenal lebih dalam dan melihat apakah harapan kita bisa berjalan ke arah yang sama.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 9 -->
+ <section class="page">
+  <div class="kicker">08 • The home I dream about</div>
+  <h2>Sebuah rumah kecil yang penuh cinta</h2>
+  <div class="card">
+   <p>Aku tidak memimpikan kehidupan yang harus selalu mewah. Aku lebih memimpikan rumah yang nyaman, tempat kita bisa menjadi diri sendiri, saling bercerita tanpa takut dihakimi, dan saling menemukan ketenangan setelah menjalani hari yang panjang.</p>
+   <p>Aku membayangkan pagi yang sederhana. Kita bangun, mengucapkan syukur kepada Allah, menyiapkan sarapan, membuat kopi, dan saling bertanya bagaimana tidur kita semalam. Mungkin ada hari ketika kita terburu-buru, mungkin ada hari ketika kita tertawa karena hal kecil, tetapi aku ingin selalu ada rasa saling menghargai di antara kita.</p>
+   <p>Aku ingin memasak bersamamu. Aku ingin belajar makanan kesukaanmu dan memperkenalkan makanan vegetarian yang biasa kumakan. Mungkin kita akan saling menggoda ketika salah satu dari kita membuat masakan yang rasanya sedikit berbeda dari biasanya. Hal-hal sederhana seperti itu bisa menjadi kenangan yang indah.</p>
+   <p>Ketika kamu lelah, aku ingin menjadi seseorang yang mau mendengarkanmu. Ketika aku lelah, aku berharap aku juga bisa bercerita kepadamu. Aku ingin kita menjadi pasangan yang tidak hanya berbagi kebahagiaan, tetapi juga saling menguatkan ketika ada masalah.</p>
+   <p>Aku ingin kita menjaga kesetiaan, kejujuran, rasa hormat, dan komunikasi. Aku tidak ingin ada permainan, kebohongan, atau orang ketiga yang merusak kepercayaan. Jika ada masalah, mari kita bicarakan dengan dewasa. Jika ada kesalahpahaman, mari kita berusaha memahami sebelum mengambil kesimpulan.</p>
+   <p>Aku ingin mendukung impianmu dan tetap memberi ruang untuk dirimu berkembang. Pernikahan bukan berarti salah satu orang harus kehilangan dirinya sendiri. Aku berharap kita bisa tumbuh bersama sebagai dua orang yang saling menghormati.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 10 -->
+ <section class="page">
+  <div class="kicker">09 • The family we may build</div>
+  <h2>Jika Allah mempercayakan keluarga kepada kita</h2>
+  <div class="card">
+   <p>Jika suatu hari kita menikah dan Allah mempercayakan anak-anak kepada kita, aku ingin kita membesarkan mereka dengan penuh kasih sayang, kesabaran, pendidikan, dan nilai-nilai kebaikan. Aku ingin mereka tumbuh dalam rumah yang membuat mereka merasa aman untuk bercerita dan belajar.</p>
+   <p>Aku ingin menjadi ayah yang hadir dalam kehidupan anak-anaknya. Aku ingin membantu mereka belajar, mendengar cerita mereka, bermain bersama mereka, dan mengajarkan bahwa menghormati orang lain serta berkata jujur adalah hal yang sangat penting.</p>
+   <p>Aku ingin kita menjadi orang tua yang saling mendukung, bukan saling menyalahkan. Kita mungkin tidak akan selalu sempurna, tetapi aku berharap kita selalu mau belajar dan memperbaiki diri demi keluarga.</p>
+   <p>Dan sebelum semua impian itu, aku ingin kita membangun dasar yang kuat sebagai suami dan istri: saling percaya, saling menghormati, saling menjaga, dan tidak berhenti memilih kebaikan satu sama lain.</p>
+  </div>
+  <p class="quote">Aku tidak mencari keluarga yang sempurna. Aku berharap membangun keluarga yang penuh usaha, doa, kejujuran, dan cinta.</p>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 11 -->
+ <section class="page">
+  <div class="kicker">10 • Happy New Year, my love</div>
+  <div class="heart">✨</div>
+  <h2>Happy New Year, Sayangku!</h2>
+  <div class="card">
+   <p>Selamat Tahun Baru, Aurellie sayang. ❤️ Semoga tahun yang baru ini membawa kesehatan, ketenangan, kebahagiaan, rezeki yang baik, dan banyak alasan untuk tersenyum. Aku berharap setiap langkahmu dipenuhi kemudahan dan setiap doa baikmu mendapatkan jawaban terbaik dari Allah.</p>
+   <p>Tahun baru adalah kesempatan untuk membuka lembaran baru. Kita meninggalkan hal-hal yang sudah berlalu sebagai pelajaran, lalu melangkah ke depan dengan hati yang lebih dewasa, harapan yang lebih baik, dan niat yang lebih tulus.</p>
+   <p class="quote">Tahun baru, awal yang baru, harapan yang baru... semoga suatu hari nanti kita juga bisa memulai kehidupan baru bersama.</p>
+   <p>Aku tidak tahu semua hal yang akan terjadi sepanjang tahun ini. Aku juga tidak ingin berpura-pura bahwa semuanya akan selalu mudah. Tetapi aku berharap kita bisa belajar saling memahami, memperbaiki komunikasi, menjaga kepercayaan, dan menghargai setiap proses yang kita jalani.</p>
+   <p>Semoga tahun ini menjadi awal dari banyak kenangan indah. Mungkin kita akan tertawa bersama, belajar banyak hal baru, mengatasi kesalahpahaman, merencanakan perjalanan, dan semakin memahami apa yang benar-benar kita inginkan dalam hidup.</p>
+   <p>Aku berharap kita tidak hanya menghitung hari atau bulan, tetapi juga menghargai setiap langkah kecil. Sebab hubungan yang baik tidak dibangun hanya dari satu momen besar. Hubungan yang baik tumbuh dari perhatian sehari-hari, percakapan jujur, kesabaran, dan usaha dari dua hati.</p>
+   <p>Happy New Year, my dear Aurellie. Semoga tahun ini menjadi awal yang indah bagi kita, dan semoga Allah selalu membimbing kita menuju hal-hal yang baik. 🤍</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">Next →</button></div>
+ </section>
+
+ <!-- PAGE 12 -->
+ <section class="page">
+  <div class="kicker">11 • My promise to you</div>
+  <h2>Aku ingin membuktikan, bukan hanya mengatakan</h2>
+  <div class="card">
+   <p>Aurellie, aku tidak bisa menjanjikan bahwa hidup kita akan selalu mudah. Tidak ada manusia yang bisa mengetahui semua hal yang akan terjadi. Tetapi aku bisa berjanji untuk berusaha menjadi seseorang yang jujur, bertanggung jawab, setia, dan mau belajar dari kesalahan.</p>
+   <p>Aku ingin menghargai pendapatmu meskipun terkadang kita memiliki pandangan yang berbeda. Aku ingin mendengarkan sebelum menjawab. Aku ingin meminta maaf ketika aku salah dan tidak menjadikan ego sebagai alasan untuk menyakitimu.</p>
+   <p>Aku ingin mendukungmu ketika kamu mengejar impianmu. Aku ingin kamu tetap memiliki waktu untuk keluarga, teman, pekerjaan, dan dirimu sendiri. Aku ingin hubungan kita menjadi tempat yang menambah kebahagiaan, bukan beban yang membuat salah satu dari kita kehilangan kebebasan atau ketenangan.</p>
+   <p>Aku juga berharap kamu bisa mengenalku apa adanya. Aku bukan orang yang sempurna. Aku masih belajar, masih berkembang, dan masih punya banyak hal yang harus diperbaiki. Aku ingin kita bisa saling mengingatkan dengan lembut dan membantu satu sama lain menjadi lebih baik.</p>
+   <p>Jika kita benar-benar berjalan menuju pernikahan, aku ingin kita melakukannya dengan persiapan yang matang, restu keluarga, komunikasi yang jujur, dan niat yang baik. Aku ingin menghormati prosesnya, bukan hanya membayangkan hari bahagianya.</p>
+  </div>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="nextPage()">One last question... 💍</button></div>
+ </section>
+
+ <!-- PAGE 13 -->
+ <section class="page">
+  <div class="kicker">12 • A question from my heart</div>
+  <div class="heart">💍</div>
+  <h1>Aurellie...</h1>
+  <h2>Will you consider a future with me?</h2>
+  <div class="card">
+   <p>Sayangku, setelah semua yang kutulis, ada satu pertanyaan yang ingin kusampaikan kepadamu dengan tulus.</p>
+   <p>Aku ingin mengenalmu lebih dalam dengan tujuan menuju pernikahan, jika kita berdua merasa cocok, siap, dan yakin. Aku ingin suatu hari nanti datang dengan cara yang baik, bertemu keluargamu, membicarakan masa depan dengan penuh hormat, dan jika Allah mengizinkan, membangun rumah tangga bersama.</p>
+   <p>Aku tidak meminta kamu memberikan jawaban karena merasa kasihan, tertekan, atau takut mengecewakanku. Aku ingin jawaban yang benar-benar berasal dari hatimu. Kamu berhak mengambil waktu, bertanya, berpikir, dan memastikan apa yang kamu inginkan.</p>
+   <p>Jika kamu ingin kita melangkah perlahan sebagai dua orang yang serius saling mengenal, aku akan menghargai itu. Jika kamu ingin berbicara lebih banyak sebelum mengambil keputusan, aku siap mendengarkan. Dan jika kamu membutuhkan waktu, aku tidak akan memaksamu.</p>
+   <p class="quote">Would you like us to take this journey one sincere step at a time, with respect, patience, and good intentions?</p>
+  </div>
+  <div class="answers">
+   <button class="primary" onclick="respond('Aku juga ingin mengenalmu lebih serius. Mari kita jalani perlahan dengan niat baik. ❤️')">Yes, let's try ❤️</button>
+   <button class="secondary" onclick="respond('Aku membutuhkan waktu untuk memikirkannya. Terima kasih sudah menghargai perasaanku. 🤍')">I need more time</button>
+   <button class="secondary" onclick="respond('Aku ingin kita berbicara lebih banyak terlebih dahulu. Mari saling memahami. 🤍')">Let's talk first</button>
+  </div>
+  <p id="answerText"></p>
+  <p class="center">Apa pun jawabanmu, terima kasih sudah membaca surat kecil ini sampai akhir. Aku menghargai dirimu, waktumu, dan perasaanmu. Semoga kita selalu diberi petunjuk untuk memilih hal yang baik.</p>
+  <div class="nav"><button class="secondary" onclick="prevPage()">← Back</button><button class="primary" onclick="goTo(0)">Read from the beginning ↺</button></div>
+ </section>
+
+ <footer>MADE WITH A SINCERE HEART • BISMILLAH • A NEW YEAR • A NEW BEGINNING</footer>
+</main>
+<script>
+let pageIndex=0;
+const allPages=[...document.querySelectorAll('.page')];
+const progressFill=document.getElementById('progressFill');
+function showPage(index){
+ pageIndex=Math.max(0,Math.min(index,allPages.length-1));
+ allPages.forEach((page,i)=>page.classList.toggle('active',i===pageIndex));
+ progressFill.style.width=((pageIndex+1)/allPages.length*100)+'%';
+ const answer=document.getElementById('answerText');
+ if(answer) answer.textContent='';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function nextPage(){showPage(pageIndex+1)}
+function prevPage(){showPage(pageIndex-1)}
+function goTo(index){showPage(index)}
+function respond(message){document.getElementById('answerText').textContent=message}
+setInterval(()=>{
+ const item=document.createElement('span');
+ item.className='float';
+ item.textContent=['❤','♡','✦','♥'][Math.floor(Math.random()*4)];
+ item.style.left=(Math.random()*100)+'vw';
+ item.style.fontSize=(12+Math.random()*21)+'px';
+ item.style.color=['#ff9fbe','#f4d18b','#ffd5e4'][Math.floor(Math.random()*3)];
+ item.style.animationDuration=(7+Math.random()*8)+'s';
+ document.getElementById('sky').appendChild(item);
+ setTimeout(()=>item.remove(),16000);
+},650);
+</script>
+</body>
+</html>
